@@ -9,7 +9,7 @@ authors:
     given-names: "Almohammady S."
   - family-names: "Abdel Razek"
     given-names: "Mohamed"
-year: 2026
+date-released: "2026-11-29"
 license: MIT
 type: software
 doi: "10.5281/zenodo.24649416"
