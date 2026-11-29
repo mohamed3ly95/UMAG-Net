@@ -1,0 +1,13 @@
+Dataset,Stratum,dice_full
+ACDC,low,0.9186
+ACDC,mid,0.9346
+ACDC,high,0.9492
+BUSI,low,0.6794
+BUSI,mid,0.7655
+BUSI,high,0.8401
+Kvasir-SEG,low,0.7819
+Kvasir-SEG,mid,0.8215
+Kvasir-SEG,high,0.7955
+Lgg-mri,low,0.4773
+Lgg-mri,mid,0.6949
+Lgg-mri,high,0.7024

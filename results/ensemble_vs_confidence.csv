@@ -1,0 +1,5 @@
+dataset,images,dice_individual,dice_ensemble,ddice_ens_-_ind,auroc_var,auroc_c_seed1,auroc_c_mean
+ACDC,82,0.9228,0.9247,0.0074,0.96,0.908,0.52
+BUSI,78,0.735,0.7788,0.0508,0.8422,0.5899,0.3256
+Kvasir-SEG,138,0.8031,0.8159,0.0163,0.8739,0.8144,0.588
+Lgg-mri,193,0.8201,0.8289,0.0157,0.9216,0.547,0.5013

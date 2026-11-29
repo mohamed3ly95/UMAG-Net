@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this archive."
+title: "UMAG-Net: Uncertainty-Aware Multi-Scale Attention-Gated Network for Medical Image Segmentation"
+abstract: "Reference implementation of UMAG-Net, a confidence-guided skip-fusion segmentation network, together with the benchmark, the reviewer-response analyses and the result files reported in the manuscript."
+authors:
+  - family-names: "Shaaban"
+    given-names: "Mohamed Ali"
+  - family-names: "Alsharkawy"
+    given-names: "Almohammady S."
+  - family-names: "Abdel Razek"
+    given-names: "Mohamed"
+year: 2026
+license: MIT
+type: software
+keywords:
+  - medical image segmentation
+  - confidence estimation
+  - attention gate
+  - reliability
+repository-code: "https://github.com/UMAG-Net/UMAG-Net"

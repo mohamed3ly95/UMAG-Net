@@ -1,0 +1,13 @@
+dataset,task,unit,seed,n,macro_auc,ci_low,ci_high,balanced_acc,recall
+BUSI,3-class (held-out),image,42,116,0.9378,0.887,0.975,0.8548,"[0.95, 0.969, 0.645]"
+BUSI,3-class (held-out),image,123,116,0.9438,0.8994,0.9755,0.7891,"[0.75, 0.908, 0.71]"
+BUSI,3-class (held-out),image,999,116,0.9503,0.9081,0.9806,0.8539,"[0.8, 0.923, 0.839]"
+ACDC,5-class (held-out),patient,42,15,0.833,0.7032,0.977,0.7,"[0.5, 0.667, 1.0, 1.0, 0.333]"
+ACDC,5-class (5-fold CV),patient,42,100,0.8516,0.7982,0.9021,0.61,"[0.75, 0.6, 0.35, 0.7, 0.65]"
+ACDC,binary NOR vs rest (5-fold CV),patient,42,100,0.8912,,,,
+ACDC,5-class (held-out),patient,123,15,0.832,0.7269,0.9571,0.6,"[0.333, 0.333, 1.0, 1.0, 0.333]"
+ACDC,5-class (5-fold CV),patient,123,100,0.7725,0.7094,0.8294,0.52,"[0.65, 0.55, 0.25, 0.6, 0.55]"
+ACDC,binary NOR vs rest (5-fold CV),patient,123,100,0.7838,,,,
+ACDC,5-class (held-out),patient,999,15,0.8039,0.6827,0.9428,0.5333,"[0.167, 0.667, 1.0, 0.5, 0.333]"
+ACDC,5-class (5-fold CV),patient,999,100,0.796,0.7386,0.8536,0.46,"[0.5, 0.65, 0.25, 0.45, 0.45]"
+ACDC,binary NOR vs rest (5-fold CV),patient,999,100,0.7388,,,,

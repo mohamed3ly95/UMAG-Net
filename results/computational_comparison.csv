@@ -1,0 +1,13 @@
+Dataset,Model,Params_M,FLOPs_G,FLOPs_Method,GPU_Mem_MB,Inference_ms,FPS
+BUSI,UMAG-Net,10.546,90.472,THOP only,310.7,53.37,18.74
+BUSI,UM-Mamba,16.423,148.062,THOP + analytical UM-Mamba recurrent-scan,711.5,287.44,3.48
+BUSI,BAM-UNet,34.434,11.293,THOP + analytical VMamba selective-scan,474.5,16.58,60.32
+BUSI,UniverSeg-v2,1.183,209.305,THOP only,4976.9,170.62,5.86
+BUSI,SAM-Med2D,271.242,130.74,THOP only,2169.8,61.8,16.18
+BUSI,H-vmunet,8.973,2.622,THOP + analytical VMamba selective-scan,137.4,94.4,10.59
+BUSI,MISSFormer,42.462,14.502,THOP only,398.3,23.98,41.7
+BUSI,VMUNet,44.274,20.142,THOP + analytical VMamba selective-scan,630.3,31.48,31.77
+BUSI,U-Net,31.3,109.466,THOP only,520.1,62.1,16.1
+BUSI,UNet++,9.225,69.213,THOP only,264.5,53.91,18.55
+BUSI,nnU-Net,33.47,230.364,THOP only,567.8,26.17,38.21
+BUSI,nnSAM,40.126,308.685,THOP only,578.6,86.85,11.51
