@@ -12,9 +12,11 @@ authors:
 year: 2026
 license: MIT
 type: software
+doi: "10.5281/zenodo.24649416"
+url: "https://doi.org/10.5281/zenodo.24649416"
+repository-code: "https://github.com/mohamed3ly95/UMAG-Net"
 keywords:
   - medical image segmentation
   - confidence estimation
   - attention gate
   - reliability
-repository-code: "https://github.com/UMAG-Net/UMAG-Net"
